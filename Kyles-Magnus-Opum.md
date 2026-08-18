@@ -13,6 +13,8 @@ A Micro-transaction first game that wins GOTY at launch, smashes pre-order recor
 * Skyrim (Nintendo Switch version)
 * Binding of Isac
 * Pong
+* Lamps
+* Skyrim (The Fridge edition)
 
 ## Time Line
 We need to have pushed to production #Yesterday
